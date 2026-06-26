@@ -40,3 +40,27 @@ if (weatherData[city]) {
 } else {
     console.log(chalk.red(`No weather data available for "${city}".`));
 }
+/*
+==========================================
+Written Response
+
+1. Purpose of package.json:
+   package.json stores information about the project,
+   including its dependencies, scripts, version, and metadata.
+   It allows npm to manage packages required by the application.
+
+2. Why node_modules should not be in version control:
+   The node_modules folder can become very large because it
+   contains all installed packages. Since dependencies are
+   already listed in package.json, other developers can
+   reinstall them using npm install. Therefore, node_modules
+   should be added to .gitignore.
+
+3. Importance of npm install:
+   When npm install is run, npm reads package.json and
+   package-lock.json and downloads all required dependencies.
+   This ensures every team member has the same packages and
+   versions, making collaboration easier and preventing
+   environment-related issues.
+==========================================
+*/
